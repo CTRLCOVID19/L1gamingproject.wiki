@@ -20,7 +20,8 @@ How does each sprite behave?
 
 What variables/ constants will you need?  
 
- 
+ var playerYpos, var playerXpos, const PLAYER_SIZE, 
+ var playerXspeed, var playerYspeed
 
 Update the sprite behavior to be pseudo code with conditions and vars  
 
